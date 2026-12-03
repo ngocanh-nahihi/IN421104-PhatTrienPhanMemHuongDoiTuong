@@ -36,7 +36,7 @@ public sealed class EventService :
 
         var ev = Event.Create(club.Id, title, date, capacity);
         _events.Add(ev);
-        _logger.Info($"Event created: '{ev.Title}' ({club.Name})");
+        _logger.Info($"Event persisted: '{ev.Title}' ({club.Name})");
 
         // Snapshot để observer có thể Subscribe/Unsubscribe trong lúc duyệt.
         foreach (var observer in _observers.ToList())
