@@ -1,4 +1,6 @@
-# Bản nháp Pull Request Ch02 (chưa mở — chờ kiểm tra)
+# Pull Request Ch02
+
+https://github.com/ngocanh-nahihi/IN421104-PhatTrienPhanMemHuongDoiTuong/pull/2
 
 **Title:** `feat(ch02): refactor EduHub with SOLID and four design patterns`
 
