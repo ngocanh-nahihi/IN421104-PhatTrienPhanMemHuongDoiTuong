@@ -3,7 +3,6 @@ using EduHub.Ch02.Domain;
 
 namespace EduHub.Ch02.Patterns.Observer;
 
-/// <summary>Observer gửi email cho mọi thành viên khi có sự kiện mới.</summary>
 public sealed class EmailNotifier : IEventObserver
 {
     private readonly INotificationService _notifier;

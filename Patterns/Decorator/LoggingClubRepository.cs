@@ -3,10 +3,6 @@ using EduHub.Ch02.Domain;
 
 namespace EduHub.Ch02.Patterns.Decorator;
 
-/// <summary>
-/// Decorator: cùng ký IClubRepository, bọc repository thật và thêm ghi log.
-/// Bỏ decorator ở Program.cs thì service không phải sửa.
-/// </summary>
 public sealed class LoggingClubRepository : IClubRepository
 {
     private readonly IClubRepository _inner;

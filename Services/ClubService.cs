@@ -3,10 +3,6 @@ using EduHub.Ch02.Domain;
 
 namespace EduHub.Ch02.Services;
 
-/// <summary>
-/// Thay thế ClubManager: chỉ điều phối. Mọi việc khác giao cho domain,
-/// repository, logger và notifier — tất cả nhận qua constructor (DIP).
-/// </summary>
 public sealed class ClubService : IClubService
 {
     private readonly IClubRepository _clubs;

@@ -1,6 +1,5 @@
 namespace EduHub.Ch02.Domain;
 
-/// <summary>Sự kiện do CLB tổ chức.</summary>
 public class Event
 {
     public Guid Id { get; private set; }
@@ -20,7 +19,6 @@ public class Event
         IsOnline = isOnline;
     }
 
-    /// <summary>Tạo sự kiện; thuộc về một CLB, có tiêu đề và sức chứa dương.</summary>
     public static Event Create(Guid clubId, string title, DateTime date, int capacity, bool isOnline = false)
     {
         if (clubId == Guid.Empty)
@@ -33,6 +31,5 @@ public class Event
         return new Event(clubId, title.Trim(), date, capacity, isOnline);
     }
 
-    /// <summary>Còn chỗ cho lượt đăng ký tiếp theo không?</summary>
     public bool HasCapacity(int registeredCount) => registeredCount < Capacity;
 }

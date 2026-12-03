@@ -1,6 +1,5 @@
 namespace EduHub.Ch02.Domain;
 
-/// <summary>Câu lạc bộ sinh viên.</summary>
 public class Club
 {
     private readonly List<Member> _members = [];
@@ -10,7 +9,6 @@ public class Club
     public string Description { get; private set; }
     public DateTime CreatedAt { get; private set; }
 
-    /// <summary>Chỉ đọc: muốn thêm thành viên phải gọi <see cref="AddMember"/>.</summary>
     public IReadOnlyList<Member> Members => _members.AsReadOnly();
 
     private Club(string name, string description)
@@ -21,7 +19,6 @@ public class Club
         CreatedAt = DateTime.UtcNow;
     }
 
-    /// <summary>Tạo CLB mới; tên không được trống.</summary>
     public static Club Create(string name, string description)
     {
         if (string.IsNullOrWhiteSpace(name))
@@ -30,7 +27,6 @@ public class Club
         return new Club(name.Trim(), description?.Trim() ?? string.Empty);
     }
 
-    /// <summary>Thêm thành viên; mỗi người chỉ xuất hiện một lần.</summary>
     public void AddMember(Member member)
     {
         ArgumentNullException.ThrowIfNull(member);

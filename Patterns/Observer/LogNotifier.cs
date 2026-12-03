@@ -3,7 +3,6 @@ using EduHub.Ch02.Domain;
 
 namespace EduHub.Ch02.Patterns.Observer;
 
-/// <summary>Observer ghi log khi có sự kiện mới.</summary>
 public sealed class LogNotifier : IEventObserver
 {
     private readonly IAppLogger _logger;

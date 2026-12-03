@@ -27,7 +27,6 @@ public interface IEventQuery
     IReadOnlyList<CheckIn> CheckIns { get; }
 }
 
-/// <summary>Chỉ đăng ký người nghe; không bắt bên gọi biết các method khác.</summary>
 public interface IEventPublisher
 {
     void Subscribe(IEventObserver observer);

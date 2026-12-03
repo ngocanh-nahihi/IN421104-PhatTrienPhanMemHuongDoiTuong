@@ -7,7 +7,6 @@ public static class RegistrationStatus
     public const string Cancelled = "Cancelled";
 }
 
-/// <summary>Phiếu đăng ký của thành viên cho một sự kiện.</summary>
 public class Registration
 {
     public Guid Id { get; private set; }
@@ -33,7 +32,6 @@ public class Registration
         return new Registration(memberId, eventId);
     }
 
-    /// <summary>Chỉ xác nhận được phiếu đang Pending.</summary>
     public void Confirm()
     {
         if (Status != RegistrationStatus.Pending)
@@ -41,7 +39,6 @@ public class Registration
         Status = RegistrationStatus.Confirmed;
     }
 
-    /// <summary>Hủy phiếu; không hủy lại phiếu đã hủy.</summary>
     public void Cancel()
     {
         if (Status == RegistrationStatus.Cancelled)

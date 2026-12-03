@@ -4,7 +4,6 @@ using EduHub.Ch02.Models;
 
 namespace EduHub.Ch02.Patterns.Factory;
 
-/// <summary>Factory: quyết định tạo kênh nào; nơi gọi chỉ truyền enum.</summary>
 public sealed class NotificationServiceFactory : INotificationServiceFactory
 {
     public INotificationService Create(NotificationChannel channel) => channel switch

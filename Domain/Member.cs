@@ -6,7 +6,6 @@ public enum MemberStatus
     Inactive
 }
 
-/// <summary>Thành viên sinh viên của CLB.</summary>
 public class Member
 {
     public Guid Id { get; private set; }
@@ -26,7 +25,6 @@ public class Member
         Status = MemberStatus.Active;
     }
 
-    /// <summary>Tạo thành viên mới; kiểm tra tên, email và MSSV.</summary>
     public static Member Create(string name, string email, string studentCode)
     {
         if (string.IsNullOrWhiteSpace(name))

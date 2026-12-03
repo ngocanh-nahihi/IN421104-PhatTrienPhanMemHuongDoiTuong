@@ -3,10 +3,6 @@ using EduHub.Ch02.Domain;
 
 namespace EduHub.Ch02.Services;
 
-/// <summary>
-/// Điều phối sự kiện, đăng ký và điểm danh. Ký nhiều interface nhỏ (ISP)
-/// và phát tin cho mọi observer đã đăng ký khi có sự kiện mới.
-/// </summary>
 public sealed class EventService :
     IEventPlanner, IEventRegistration, IEventCheckIn, IEventQuery, IEventPublisher
 {

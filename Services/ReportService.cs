@@ -3,7 +3,6 @@ using EduHub.Ch02.Models;
 
 namespace EduHub.Ch02.Services;
 
-/// <summary>Tính thống kê; việc trình bày giao cho IReportStrategy (Strategy).</summary>
 public sealed class ReportService : IReportService
 {
     private readonly IClubRepository _clubs;

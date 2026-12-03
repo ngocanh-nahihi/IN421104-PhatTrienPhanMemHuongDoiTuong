@@ -6,7 +6,6 @@ public static class CheckInMethod
     public const string QrCode = "QrCode";
 }
 
-/// <summary>Biên bản điểm danh của một phiếu đăng ký.</summary>
 public class CheckIn
 {
     public Guid Id { get; private set; }
@@ -22,7 +21,6 @@ public class CheckIn
         Method = method;
     }
 
-    /// <summary>Chỉ điểm danh được phiếu đã Confirm; method là Manual hoặc QrCode.</summary>
     public static CheckIn Create(Registration registration, string method = CheckInMethod.Manual)
     {
         ArgumentNullException.ThrowIfNull(registration);
