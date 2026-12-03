@@ -12,7 +12,7 @@ public class MemberTests
         var badEmail = "khong-co-at";
 
         // Act
-        var act = () => Member.Create("Anh", badEmail, "0024419019");
+        var act = () => Member.Create("Phạm Ngọc Anh", badEmail, "0024419019");
 
         // Assert
         Assert.Throws<ArgumentException>(act);
@@ -22,7 +22,7 @@ public class MemberTests
     public void Deactivate_ChangesStatusAndActiveFlag()
     {
         // Arrange
-        var member = Member.Create("Anh", "anh@student.dthu.edu.vn", "0024419019");
+        var member = Member.Create("Phạm Ngọc Anh", "0024419019@student.dthu.edu.vn", "0024419019");
         Assert.True(member.IsActive());
 
         // Act

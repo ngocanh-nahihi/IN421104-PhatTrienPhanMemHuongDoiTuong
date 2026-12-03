@@ -2,6 +2,8 @@
 
 https://github.com/ngocanh-nahihi/IN421104-PhatTrienPhanMemHuongDoiTuong/pull/2
 
+Phạm Ngọc Anh · ĐHCNTT24D-IT · MSSV: 0024419019
+
 **Title:** `feat(ch02): refactor EduHub with SOLID and four design patterns`
 
 **Base:** `main` ← **Compare:** `ch02/0024419019`

@@ -23,7 +23,7 @@ public class ClubTests
     {
         // Arrange
         var club = Club.Create("Tech Club", "CNTT");
-        var member = Member.Create("Anh", "anh@student.dthu.edu.vn", "0024419019");
+        var member = Member.Create("Phạm Ngọc Anh", "0024419019@student.dthu.edu.vn", "0024419019");
         club.AddMember(member);
 
         // Act
@@ -39,7 +39,7 @@ public class ClubTests
     {
         // Arrange
         var club = Club.Create("Tech Club", "CNTT");
-        var member = Member.Create("Anh", "anh@student.dthu.edu.vn", "0024419019");
+        var member = Member.Create("Phạm Ngọc Anh", "0024419019@student.dthu.edu.vn", "0024419019");
 
         // Act
         club.AddMember(member);

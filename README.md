@@ -1,6 +1,6 @@
 # IN4211 — Ch02: Refactoring EduHub theo SOLID & Design Patterns
 
-MSSV: **0024419019** · Nhánh nộp bài: `ch02/0024419019` · CLO1, CLO2, CLO4, CLO5
+Phạm Ngọc Anh · ĐHCNTT24D-IT · MSSV: **0024419019** · Nhánh nộp bài: `ch02/0024419019` · CLO1, CLO2, CLO4, CLO5
 
 Bài tập chương 2: thay thế `ClubManager` (God class) bằng các class nhỏ giao tiếp qua interface, áp dụng 4 pattern trọng tâm và viết unit test cho Domain.
 

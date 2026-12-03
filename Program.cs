@@ -46,9 +46,9 @@ var club = clubService.CreateClub(
     "president@student.dthu.edu.vn");
 Console.WriteLine($"Đã tạo CLB '{club.Name}'.");
 
-var m1 = Member.Create("Huynh Vo Minh Doan", "doan@student.dthu.edu.vn", "0024419249");
-var m2 = Member.Create("Pham Ngoc Anh", "anh@student.dthu.edu.vn", "0024419250");
-var m3 = Member.Create("Nguyen Van B", "b@student.dthu.edu.vn", "0024419251");
+var m1 = Member.Create("Phạm Ngọc Anh", "0024419019@student.dthu.edu.vn", "0024419019");
+var m2 = Member.Create("Thành viên B", "memberb@student.dthu.edu.vn", "0024419002");
+var m3 = Member.Create("Thành viên C", "memberc@student.dthu.edu.vn", "0024419003");
 clubService.AddMember(club.Id, m1);
 clubService.AddMember(club.Id, m2);
 clubService.AddMember(club.Id, m3);

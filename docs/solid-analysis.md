@@ -1,6 +1,6 @@
 # Phân tích vi phạm SOLID trong `ClubManager` — Bài tập Ch02
 
-MSSV: **0024419019** · Nhánh: `ch02/0024419019` · Học phần: IN4211 (Chương 2)
+Phạm Ngọc Anh · ĐHCNTT24D-IT · MSSV: **0024419019** · Nhánh: `ch02/0024419019` · Học phần: IN4211 (Chương 2)
 
 ## 1. Đoạn mã "trước" (dựng lại từ starter/slide của đề)
 
