@@ -2,7 +2,7 @@ using EduHub.Domain.Entities;
 
 namespace EduHub.Tests.Domain;
 
-// Test mẫu cho lớp Domain (chạy được ngay, không cần database)
+// Domain không phụ thuộc database nên mấy test này chạy rất nhanh.
 public class EventTests
 {
     [Fact]
