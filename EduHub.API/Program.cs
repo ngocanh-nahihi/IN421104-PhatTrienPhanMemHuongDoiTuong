@@ -29,8 +29,11 @@ builder.Services.AddScoped<IClubRepository, EfClubRepository>();
 builder.Services.AddScoped<IEventRepository, EfEventRepository>();
 builder.Services.AddScoped<IRegistrationRepository, EfRegistrationRepository>();
 
-// TODO [Nhiệm vụ 3-5] IEventReportQuery, ClubService, EventService, GetEventsQueryHandler,
-//  RegisterForEventCommandHandler, GetEventRegistrationsQueryHandler, CancelRegistrationCommandHandler.
+builder.Services.AddScoped<ClubService>();
+builder.Services.AddScoped<EventService>();
+builder.Services.AddScoped<GetEventsQueryHandler>();
+
+// TODO [Nhiệm vụ 4-5] handler đăng ký và IEventReportQuery.
 
 var app = builder.Build();
 
