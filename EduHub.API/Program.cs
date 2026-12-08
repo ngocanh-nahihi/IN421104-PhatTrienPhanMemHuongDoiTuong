@@ -37,7 +37,7 @@ builder.Services.AddScoped<RegisterForEventCommandHandler>();
 builder.Services.AddScoped<GetEventRegistrationsQueryHandler>();
 builder.Services.AddScoped<CancelRegistrationCommandHandler>();
 
-// TODO [Nhiệm vụ 5] IEventReportQuery -> DapperEventReportQuery.
+builder.Services.AddScoped<IEventReportQuery, DapperEventReportQuery>();
 
 var app = builder.Build();
 
