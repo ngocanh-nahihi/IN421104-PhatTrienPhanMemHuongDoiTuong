@@ -33,7 +33,11 @@ builder.Services.AddScoped<ClubService>();
 builder.Services.AddScoped<EventService>();
 builder.Services.AddScoped<GetEventsQueryHandler>();
 
-// TODO [Nhiệm vụ 4-5] handler đăng ký và IEventReportQuery.
+builder.Services.AddScoped<RegisterForEventCommandHandler>();
+builder.Services.AddScoped<GetEventRegistrationsQueryHandler>();
+builder.Services.AddScoped<CancelRegistrationCommandHandler>();
+
+// TODO [Nhiệm vụ 5] IEventReportQuery -> DapperEventReportQuery.
 
 var app = builder.Build();
 
